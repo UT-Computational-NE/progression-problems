@@ -27,3 +27,4 @@ outputs not specified in the recommended set.
    :maxdepth: 3
 
    TRIGA/index
+   MSR/index
