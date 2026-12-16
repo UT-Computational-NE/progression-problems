@@ -12,3 +12,4 @@ problems for various physics solvers.
    :maxdepth: 2
 
    TRIGA/index
+   MSRE/index
